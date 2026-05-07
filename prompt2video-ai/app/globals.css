@@ -1,0 +1,7 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+body{ @apply bg-bg text-white min-h-screen bg-grid; }
+.card{@apply rounded-2xl border border-white/10 bg-white/5 backdrop-blur p-5;}
+.btn{@apply rounded-xl px-4 py-2 font-semibold transition hover:opacity-90 bg-gradient-to-r from-violet-500 to-cyan-500;}
+.input{@apply w-full rounded-xl border border-white/20 bg-black/30 p-3;}

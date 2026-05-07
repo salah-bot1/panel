@@ -1,0 +1,1 @@
+export default function Settings(){return <div className='card space-y-3'><h1 className='text-2xl font-semibold'>Settings</h1>{['Profile information','Theme mode','Default resolution','Default video style','Default duration','API key settings','Billing settings','Account security'].map(s=><div key={s} className='input'>{s}</div>)}</div>}
