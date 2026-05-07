@@ -1,0 +1,1 @@
+export default function Admin(){const k=['Total users','Total generated videos','Active subscriptions','Server usage','API usage','Recent videos','User management','Payment management','Reported content','System status']; return <div className='grid gap-3 md:grid-cols-2'>{k.map(i=><div key={i} className='card'>{i}</div>)}</div>}

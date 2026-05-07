@@ -1,0 +1,2 @@
+const cats=['Cinematic','Anime','Gaming','Product ads','Social media reels','YouTube intros','TikTok videos','Music videos','Real estate','Fashion','Food','Cars','Fantasy','Horror','Sci-fi'];
+export default function Templates(){return <div className='grid gap-4 md:grid-cols-3'>{cats.map(c=><div className='card' key={c}><div className='h-24 rounded bg-black/40'/> <h3 className='mt-2 font-semibold'>{c} Template</h3><p className='text-sm text-white/70'>Optimized prompt recipe for {c.toLowerCase()} videos.</p><button className='btn mt-3'>Use Template</button></div>)}</div>}

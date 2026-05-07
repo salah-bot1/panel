@@ -1,0 +1,1 @@
+export default function Page(){return <div className='mx-auto max-w-md card space-y-3'><h1 className='text-2xl font-semibold'>sign in</h1><input className='input' placeholder='Email'/><input className='input' placeholder='Password'/><button className='btn w-full'>Continue</button></div>}
